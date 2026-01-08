@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Why You Should Have Me on Your Team</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1b1f3b);
+      background-size: 400% 400%;
+      animation: gradientBG 18s ease infinite;
+      color: #ffffff;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .content {
+      max-width: 720px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 50px;
+      letter-spacing: 1px;
+    }
+
+    .section {
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(6px);
+      padding: 25px;
+      margin-bottom: 35px;
+      border-radius: 12px;
+
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.7s ease;
+    }
+
+    .section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="content">
+  <h1>Why Cutting Edge Should Have Me on Their Team</h1>
+
+  <div class="section">
+    <h2>Introduction</h2>
+    <p>
+      I am someone who values consistency, responsibility, and positive collaboration.
+      I take my work seriously while maintaining a supportive and energetic presence within a team.
+      I believe I would be a strong addition to this club.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Strong Work Ethic</h2>
+    <ul>
+      <li>I complete tasks on time and with attention to detail</li>
+      <li>I take ownership of responsibilities assigned to me</li>
+      <li>I remain consistent even during busy periods</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Positive Team Energy</h2>
+    <ul>
+      <li>I communicate clearly and respectfully</li>
+      <li>I contribute to a motivating and cooperative environment</li>
+      <li>I balance professionalism with approachability</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Why This Club</h2>
+    <p>
+      I am genuinely interested in this club because of its innovative ideals, values,
+      and the opportunity to contribute meaningfully while continuing to grow as a team member.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>What I Can Contribute</h2>
+    <ul>
+      <li>Reliable participation and follow-through</li>
+      <li>Willingness to learn and adapt</li>
+      <li>A steady and positive presence within the team</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Closing</h2>
+    <p>
+      I would be grateful for the opportunity to contribute to this club
+      and grow alongside the team.
+    </p>
+  </div>
+</div>
+
+<script>
+  const sections = document.querySelectorAll('.section');
+
+  window.addEventListener('scroll', () => {
+    sections.forEach(section => {
+      const top = section.getBoundingClientRect().top;
+      if (top < window.innerHeight - 100) {
+        section.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
